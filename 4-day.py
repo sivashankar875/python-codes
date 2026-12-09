@@ -1,3 +1,4 @@
+
 # 1.Local and Global Scope
 
 meassage = "hi siva" # global variable
