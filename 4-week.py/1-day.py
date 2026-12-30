@@ -63,4 +63,43 @@ elif ch in {"a", "e", "i", "o", "u"}:
 else:
     print("Consonant")
 
-        
+#Example A: Simple matching + OR-pattern + Guard + Wildcard\\
+day = "monday"
+match day:
+    case 'monday':
+        print("start of the work week ")
+    case "friday":
+        print("weekend is near")
+    case _:
+        print("just a regular day")
+
+day = "sunday"
+match day:
+    case "staurday" | "sunday":
+        print("weekend!")
+    case _:
+        print("weekdays") 
+
+status_code =520
+match status_code:
+    case 200:
+        print("ok")
+    case 300:
+        print("redirect")
+    case 500:
+        print("f server error")
+    case _:
+        print("zero")
+
+point = (0, 5)
+
+match point:
+    case (0, 0):
+        print("Origin")
+    case (0, y):
+        print(f"On the Y-axis at y = {y}")
+    case (x, 0):
+        print(f"On the X-axis at x = {x}")
+    case (x, y):
+        print(f"Point at ({x}, {y})")
+    
